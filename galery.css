@@ -1,0 +1,130 @@
+body {
+    position: relative;
+    background-image: url("../images/walpaper_car.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+.site-header,
+main,
+.footer,
+.site-footer {
+    position: relative;
+    z-index: 1;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.gallery-intro {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 25px 20px;
+    background: rgba(44, 30, 15, 0.78);
+    border: 1px solid rgba(214, 180, 106, 0.35);
+    border-radius: 12px;
+}
+
+.gallery-intro h1 {
+    font-size: 36px;
+    color: #F3D999;
+    margin: 0 0 10px;
+}
+
+.gallery-intro p {
+    color: #FFF8E7;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery-card {
+    width: calc(33.33% - 14px);
+    background-color: #FFFDF8;
+    border: 1px solid rgba(214, 180, 106, 0.45);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-5px);
+    border-color: #D6B46A;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.26);
+}
+
+.gallery-card a {
+    display: block;
+}
+
+.gallery-card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.35s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.03);
+}
+
+.gallery-info {
+    padding: 15px;
+}
+
+.gallery-info h2 {
+    color: #2C1E0F;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.gallery-info p {
+    color: #5C4B3B;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+
+    .gallery-card {
+        width: calc(50% - 10px);
+    }
+
+    .gallery-intro h1 {
+        font-size: 30px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .gallery-container {
+        padding: 25px 15px;
+    }
+
+    .gallery-card {
+        width: 100%;
+    }
+
+    .gallery-intro h1 {
+        font-size: 28px;
+    }
+
+}
